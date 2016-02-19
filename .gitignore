@@ -3,3 +3,5 @@
 *.orig
 *.webm
 .jshintrc
+config.bat
+node_modules
